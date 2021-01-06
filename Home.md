@@ -44,7 +44,7 @@ At Revature, the Quality Control (QC) Team manually distributes surveys using li
 
         2. NgRx
 
-        3. Jasmine/Karma
+        3. Jasmine
 
         4. Bootstrap
 
