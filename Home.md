@@ -40,13 +40,13 @@ At Revature, the Quality Control (QC) Team manually distributes surveys using li
 
 ### 3. Technologies Used
 
-        1. Angular 
+        1. [Angular](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Angular) 
 
-        2. NgRx
+        2. [NgRX](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/NgRX)
 
-        3. Jasmine
+        3. [Jasmine](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Jasmine)
 
-        4. Bootstrap
+        4. [Bootstrap](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Bootstrap)
 
 
 If described, where to put them ???? 
