@@ -40,8 +40,7 @@ At Revature, the Quality Control (QC) Team manually distributes surveys using li
 
 ### 3. Technologies Used
 
-        1. <a href="https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Angular">Angular</a>
-
+        1. [Angular](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Angular)
         2. [NgRX](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/NgRX)
 
         3. [Jasmine](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Jasmine)
