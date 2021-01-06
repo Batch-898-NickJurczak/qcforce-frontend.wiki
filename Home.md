@@ -16,10 +16,10 @@ At Revature, the Quality Control (QC) Team manually distributes surveys using li
 
 Git clone the following: 
 
-- QC-SurveyService
-- QC-SyncService
-- QC-TrainingService
-- QC-FrontEnd
+- [QC-Force Survey Service](https://github.com/Batch-898-NickJurczak/qcforce-survey-service)
+- [QC-Force Sync Service](https://github.com/Batch-898-NickJurczak/qcforce-sync-service)
+- [QC-Force Training Service](https://github.com/Batch-898-NickJurczak/qcforce-training-service)
+- [QC-Force Frontend](https://github.com/Batch-898-NickJurczak/qcforce-frontend)
 
 ?? Import the first three as a Maven Project in an IDE such as Spring Tools.
 Configure Dependencies accordingly in each application.yml file. 
