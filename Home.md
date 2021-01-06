@@ -3,6 +3,7 @@
 ## Description
 
 At Revature, the Quality Control (QC) Team manually distributes surveys using links that direct to Google Forms. This process currently does not allow single submission per associate and is rather tedious and unreliable. 
+
 The QC Force Front End is responsible for rendering a page provided the link with a generated token. This token is sent to the Sync Service to retrieve the survey content and display accordingly in the UI. Associates can fill out the form and submit it.
 
 ## Table of Contents
