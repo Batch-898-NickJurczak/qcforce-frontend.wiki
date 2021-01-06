@@ -45,7 +45,7 @@ A unique token that contains encrypted data related to the form and an expiratio
 If described, where to put them ???? 
 
 - Services
-  1. Take Survey 
-  2. Survey Submission            
+  - Take Survey 
+  - Survey Submission            
 
 
