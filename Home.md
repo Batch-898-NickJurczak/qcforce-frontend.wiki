@@ -39,13 +39,10 @@ At Revature, the Quality Control (QC) Team manually distributes surveys using li
     A unique token that contains encrypted data related to the form and an expiration date.
 
 ### 3. Technologies Used
-
-        1. [Angular](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Angular)
-        2. [NgRX](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/NgRX)
-
-        3. [Jasmine](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Jasmine)
-
-        4. [Bootstrap](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Bootstrap)
+- [Angular](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Angular)
+- [NgRX](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/NgRX)
+- [Jasmine](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Jasmine)
+- [Bootstrap](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Bootstrap)
 
 
 If described, where to put them ???? 
