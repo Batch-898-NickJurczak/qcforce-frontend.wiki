@@ -47,6 +47,12 @@ A unique token that contains encrypted data related to the form and an expiratio
 If described, where to put them ???? 
 
 - Services
+ (Admin Services)
+  - Create a new survey question
+  - Pull existing questions from the database
+  - Generate a new survey based on selected questions
+
+ (Associate Services)
   - Take Survey 
   - Survey Submission            
 
