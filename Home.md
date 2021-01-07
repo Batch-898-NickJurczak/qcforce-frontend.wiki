@@ -2,9 +2,11 @@
 
 ## Description
 
-At Revature, the Quality Control (QC) Team manually distributes surveys using links that direct to Google Forms. This process currently does not allow single submission per associate and is rather tedious and unreliable. 
+At Revature, the Quality Control (QC) Team manually distributes surveys using links that direct to Google Forms. This process currently does not allow single submission per associate and is rather tedious and unreliable. It also relies on the usage of Google's API to generate forms, which the current code will replace.
 
-The QC Force Front End is responsible for rendering a page provided the link with a generated token. This token is sent to the Sync Service to retrieve the survey content and display accordingly in the UI. Associates can fill out the form and submit it.
+For admins (the Quality Control team), the QC Force Front End is responsible for providing a UI template for creating custom questions, retreiving questions, and using them to generate new surveys.
+
+For associates, the QC Force Front End is responsible for rendering a page provided the link with a generated token. This token is sent to the Sync Service to retrieve the survey content and display accordingly in the UI. Associates can fill out the form and submit it.
 
 ## Table of Contents
 
@@ -35,7 +37,7 @@ In a terminal, run `ng serve -o` to open the UI in a browser.
 ### 2. Usage
 
 The intent of the QC-Front End 
-A unique token that contains encrypted data related to the form and an expiration date.
+###A unique token that contains encrypted data related to the form and an expiration date.
 
 ### 3. Technologies Used
 - [Angular](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Angular)
