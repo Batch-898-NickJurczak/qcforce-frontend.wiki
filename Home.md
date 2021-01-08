@@ -36,6 +36,7 @@ In a terminal, run `ng serve -o` to open the UI in a browser.
 The intent of the QC-Front End is to provide associates access to a site in which they can complete an assigned survey and submit. 
 After a link gets sent via email, an Associate can click and redirect to the QC force page.
 This link has a unique token containing encrypted data related to the survey and an expiration date. This token gets authenticated behind scenes and renders the content in the UI. 
+
 For more analysis, please install the Chrome extensions for Angular and NgRx called 'Redux Dev Tools' and 'Augury'.
 
 ### 3. Technologies Used
