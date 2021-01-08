@@ -45,7 +45,6 @@ For more analysis, please install the Chrome extensions for Angular and NgRx cal
 - [Bootstrap](https://github.com/Batch-898-NickJurczak/qcforce-frontend/wiki/Bootstrap)
 
 
-If described, where to put them ???? 
 
 ## Services
  
